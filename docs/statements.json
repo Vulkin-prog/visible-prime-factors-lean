@@ -1,0 +1,171 @@
+[
+  {
+    "env": "theorem",
+    "source": "visible-prime-factors/main.tex",
+    "start": 58,
+    "end": 78,
+    "labels": [
+      "th:main",
+      "eq:adaptive"
+    ],
+    "caption": "Exact factor observations",
+    "refs": [
+      "regime"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "b856e5b2b9b73a4ef5d2f4c450c1f5ffce2190ac2df64f429f276eaf1d66e713"
+  },
+  {
+    "env": "theorem",
+    "source": "visible-prime-factors/main.tex",
+    "start": 96,
+    "end": 103,
+    "labels": [
+      "th:joint",
+      "eq:joint"
+    ],
+    "caption": "The cofactor and the marked list",
+    "refs": [
+      "regime"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 3,
+    "number": "Theorem 1.2",
+    "sha256": "85238a7dda1e52d5de665c0677fcc79412aa13c8bb4c9ab5a9cb4505f4bc36a7"
+  },
+  {
+    "env": "corollary",
+    "source": "visible-prime-factors/main.tex",
+    "start": 112,
+    "end": 123,
+    "labels": [
+      "cor:censored"
+    ],
+    "caption": "Keeping the neighbouring mark at every cutoff",
+    "refs": [
+      "regime"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 3,
+    "number": "Corollary 1.3",
+    "sha256": "f876e72aedf49e5f116748358b6110f4e9c6246d571a091b6d5393e4134d20bb"
+  },
+  {
+    "env": "lemma",
+    "source": "visible-prime-factors/single.tex",
+    "start": 4,
+    "end": 11,
+    "labels": [
+      "lem:rough"
+    ],
+    "caption": "Small factors and repeated factors",
+    "refs": [
+      "regime"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 5,
+    "number": "Lemma 2.1",
+    "sha256": "139cb562577acdcaccda8cf1eaf7baec76aacbd95fab7da57d8e02fcd7dfc236"
+  },
+  {
+    "env": "proposition",
+    "source": "visible-prime-factors/single.tex",
+    "start": 28,
+    "end": 35,
+    "labels": [
+      "prop:onesite",
+      "eq:simplex"
+    ],
+    "caption": "The marked simplex",
+    "refs": [
+      "th:main"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 6,
+    "number": "Proposition 2.2",
+    "sha256": "1984571c986209735f28cc1f4522ff3f0d795d6e403e91b9efbb731e04cdc963"
+  },
+  {
+    "env": "proposition",
+    "source": "visible-prime-factors/transfer.tex",
+    "start": 11,
+    "end": 20,
+    "labels": [
+      "prop:transfer",
+      "eq:transfer",
+      "eq:primitive"
+    ],
+    "caption": "One free prime",
+    "refs": [
+      "regime"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 7,
+    "number": "Proposition 3.1",
+    "sha256": "329b3142531a763a54ddb0b3a016a250312f7d8758cd8dd65c889a419df12021"
+  },
+  {
+    "env": "theorem",
+    "source": "visible-prime-factors/limits.tex",
+    "start": 4,
+    "end": 11,
+    "labels": [
+      "th:limits"
+    ],
+    "caption": "Conditional limits from the marked model",
+    "refs": [
+      "regime",
+      "introclt",
+      "intromin"
+    ],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 14,
+    "number": "Theorem 6.1",
+    "sha256": "d02574a1bf0910dbe6ef57e1cf7b260798e544b0025b5f193c9963337fa43f4f"
+  },
+  {
+    "env": "corollary",
+    "source": "visible-prime-factors/limits.tex",
+    "start": 27,
+    "end": 35,
+    "labels": [
+      "cor:window"
+    ],
+    "caption": "Frequency windows",
+    "refs": [],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 15,
+    "number": "Corollary 6.2",
+    "sha256": "8e61cd286ea9b1fdb62eccc1b58c1863726f398ce7cc79b10eb5a11320b71b90"
+  },
+  {
+    "env": "proposition",
+    "source": "visible-prime-factors/progressions.tex",
+    "start": 4,
+    "end": 10,
+    "labels": [],
+    "caption": "",
+    "refs": [],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 16,
+    "number": "Proposition A.1",
+    "sha256": "71d1cfd4b2bf0e728ac03768236a58d8146097dea712eaeeacec2ad29f58cb2a"
+  },
+  {
+    "env": "theorem",
+    "source": "visible-prime-factors/targets.tex",
+    "start": 12,
+    "end": 20,
+    "labels": [
+      "th:targets"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Visible_Prime_Factors.pdf",
+    "page": 17,
+    "number": "Theorem B.1",
+    "sha256": "c3acc94864055b10321eee5d47ff670aad23a7627057b558b60f775d3d0b2acb"
+  }
+]

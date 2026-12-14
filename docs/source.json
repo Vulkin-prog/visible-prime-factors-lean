@@ -1,0 +1,25 @@
+{
+  "id": 24578867,
+  "title": "Visible prime factors under neighbouring critical divisor weights",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578867",
+  "conceptdoi": "10.5281/zenodo.24578866",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Visible_Prime_Factors_sources.zip",
+      "url": "https://zenodo.org/api/records/24578867/files/Visible_Prime_Factors_sources.zip/content",
+      "size": 45179,
+      "checksum": "md5:8d874754b23852fa37150796da22e015",
+      "sha256": "e86c91db02636a17a84d5be0d02a214852c3a85078449e081b40255c2baeed3b"
+    },
+    {
+      "filename": "Visible_Prime_Factors.pdf",
+      "url": "https://zenodo.org/api/records/24578867/files/Visible_Prime_Factors.pdf/content",
+      "size": 532475,
+      "checksum": "md5:42b8c63e224d0b0bc74c1f3bdf32db05",
+      "sha256": "c150f9bf602fc6469028c1c259598b299e60595680a6e23638db0caf60e3bf90"
+    }
+  ]
+}
