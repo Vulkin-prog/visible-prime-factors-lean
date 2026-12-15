@@ -2,6 +2,8 @@
 
 This Lean 4 project studies [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.24578867). It is a **partial formalization** for a single prospective Palomar record. The arithmetic transfer, the conditional limit law and other open inputs are identified in the [research log](docs/findings.md). Nothing has been submitted.
 
+The [eight-page research note](docs/mark-and-windows.pdf) ([TeX](docs/mark-and-windows.tex)) gives the arguments and links to the [proof snapshot](https://github.com/Vulkin-prog/visible-prime-factors-lean/tree/5a151e1052c9c83d6512f54139c646309fb31eef).
+
 ## Two quantitative results
 
 Let $s$ decrease to zero and let the integer cutoff $n$ diverge at an arbitrary rate. Draw an odd prime with the paper’s weights $c_p$ through $n$, independently of the Bernoulli pool with success probabilities $q_p$. Let $D$ be the variation distance between the joint laws of the prime and the pool before and after erasing its bit. The [exact cost](VisiblePrimes/Erasure.lean) and its [leading term](VisiblePrimes/Equivalent.lean) are

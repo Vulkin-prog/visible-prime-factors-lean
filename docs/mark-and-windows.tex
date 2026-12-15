@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={The cost of erasing a prime mark}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Prime marks}\fancyhead[R]{\small\color{sea}Dependence and frequency windows}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/visible-prime-factors-lean}
+\newcommand{\file}[1]{\href{\repo/blob/5a151e1052c9c83d6512f54139c646309fb31eef/VisiblePrimes/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+\newcommand{\V}{\mathrm{TV}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\G}{\Phi}
+\newcommand{\dd}{\,\mathrm{d}}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{sea}\small\sffamily RESEARCH NOTE \hfill FOR CRITICAL REVIEW}
+\vspace{1.6em}
+
+\noindent{\LARGE\bfseries\color{ink} The cost of erasing a prime mark\par}
+\smallskip
+\noindent{\large A two-parameter equivalent and a criterion for frequency windows\par}
+\medskip
+\noindent\textit{Prepared for Brice Pouly by OpenAI Codex (GPT-6).}
+\bigskip
+
+\noindent In \href{https://doi.org/10.5281/zenodo.24578867}{\emph{Visible prime factors under neighbouring critical divisor weights}}, Pouly first analyses a model for the prime factors of the neighbour. The model singles out one prime. An independent pool of Bernoulli bits records the others, with the bit of the marked prime erased. How much dependence does this last operation introduce?
+
+Throughout the first three pages $s>0$ and $n\ge3$ is an integer. The panel consists of the odd primes $p\le n$. Set
+\[
+ t_p=p^{-s},\qquad c_p=\frac{(\log p)t_p}{p-1-t_p},\qquad
+ q_p=\frac{1-t_p}{p-1-t_p},\qquad C_s(n)=\sum_{2<p\le n}c_p.
+\]
+Draw $R$ with masses $c_p/C_s(n)$ independently of the pool $B=(B_p)$ with independent success probabilities $q_p$. Write $B^{\circ}$ for the pool with $B_R$ set to zero. Retain $R$ in both experiments and let $D_s(n)$ be the total variation distance between the laws of $(R,B)$ and $(R,B^\circ)$.
+
+\begin{theorem}\label{th:price}
+For every panel,
+\[
+ D_s(n)=\frac{\sum_{2<p\le n}c_pq_p}{C_s(n)}.
+\]
+Along any sequence $s\to0^+$, $n\to\infty$,
+\[
+ \frac{1-n^{-s}}{s^2}D_s(n)\ \longrightarrow\
+ A:=\sum_{p>2}\left(\frac{\log p}{p-2}\right)^2,\qquad 0<A<\infty .
+\]
+\end{theorem}
+
+Thus for $s\log n\to\infty$ the distance is asymptotic to $As^2$. For $s\log n\to c\in(0,\infty)$ the leading coefficient becomes $A/(1-e^{-c})$. Even when $s\log n\to0$ the equivalent gives $D_s(n)\sim As/\log n$. These three consequences follow by the real exponential limit at zero.
+
+The second part of this note studies the frequency test of Corollary~6.2. Its main estimate applies to every finite experiment. Only its normal-law application requires a conditional limit input from the paper.
+
+\medskip
+\noindent\lean{\file{Erasure}, \file{Constant} and \file{Equivalent} prove the identity, convergence of the prime sum and the joint limit. The definitions are in \file{BasisData}.}
+
+\newpage
+\section*{The product law and its normalization}
+
+Start with independent divisibility probabilities $1/(p-1)$. For the term designating $r$, give the configuration weight zero if $r$ is absent. Otherwise multiply by $(\log r)t_r$ and by $1-t_p$ at each other present $p$. For $p\ne r$ the total local factor is
+\[
+ \left(1-\frac1{p-1}\right)+\frac{1-t_p}{p-1}
+ =1-\frac{t_p}{p-1}.
+\]
+The conditional inclusion probability is $q_p$. At $r$ the total factor is $(\log r)t_r/(r-1)$, which is $c_r$ times the ordinary factor. Consequently the total weight over configurations and marks is
+\[
+ C_s(n)\prod_{2<p\le n}\left(1-\frac{t_p}{p-1}\right).
+\]
+The mark is drawn as on page one, and the marked list is obtained by forcing its bit to one. Removing the marked prime from this list gives $B^\circ$. Conditional on $R=r$, the unaltered pool is a mixture of the two disjoint laws forcing $B_r=0$ or $B_r=1$, with masses $1-q_r$ and $q_r$. Its distance to the first law is exactly $q_r$. Since the mark is retained, the distances on these disjoint rows add with their common weights. This proves the finite identity.
+
+\subsection*{An elementary uniform estimate}
+We give details of the normalization needed even for slowly growing cutoffs. Write $L_n=\sum_{p\le n}\log p/p$, now including $2$. For $v_p$ the exponent in $n!$,
+\[
+ n/p-1\le v_p\le n/(p-1),\qquad
+ n\log n-n\le\log(n!)\le n\log n.
+\]
+The first pair follows from the first power and the geometric series. The second follows by induction using $\log(1+1/n)\le 1/n$. For $p\ge2$,
+\[
+ \frac{\log p}{p(p-1)}
+ \le \frac{2}{p\sqrt p}
+ \le 4\left(\frac1{\sqrt{p-1}}-\frac1{\sqrt p}\right).
+\]
+Here $\log p\le2(\sqrt p-1)$, and rationalizing the last difference proves the second inequality. Summing over all integers bounds the correction by $4$. Using the two estimates for $v_p$ in $\log(n!)=\sum v_p\log p$ gives
+\[
+ \log n-5\le L_n\le\log n+3,\qquad n\ge1.
+\]
+For the upper bound use $\sum_{p\le n}\log p\le n\log 4\le3n$ from Chebyshev's estimate in Mathlib.
+
+\medskip
+\noindent\lean{\file{Bernoulli} and \file{Tilting} give the primewise identity. The estimates above are in \file{Correction}, \file{Factorial} and \file{Mertens}.}
+
+\newpage
+\section*{Simultaneous variation of the cutoff and exponent}
+
+Put $t_j=j^{-s}$ at all positive integers and $M_n=\sum_{p\le n}t_p\log p/p$. If $\Delta_j=\log(j+1)-\log j$, the two inequalities $1\pm s\Delta_j\le e^{\pm s\Delta_j}$ give
+\[
+ 0\le t_j-t_{j+1}-s\Delta_jt_{j+1}\le s(t_j-t_{j+1}).
+\]
+In the last inequality use $\Delta_j\le1$. Subtract the endpoint term and put $U_j=sM_j-(1-t_j)-st_j(L_j-\log j)$. Then $U_1=0$ and
+\[
+ U_{j+1}-U_j=s(t_j-t_{j+1})(L_j-\log j)
+             -(t_j-t_{j+1}-s\Delta_jt_{j+1}).
+\]
+Thus $|U_n|\le6s(1-t_n)$ and $|sM_n-(1-t_n)|\le6s$. At odd $p$ the local correction $c_p-t_p\log p/p$ is bounded between zero and $4\log p/[p(p-1)]$, since $(1+t_p)(p-1)/(p-1-t_p)\le4$. The same absolute bound covers dropping $2$. Hence
+\begin{equation}\label{normal}
+ |sC_s(n)-(1-n^{-s})|\le22s.
+\end{equation}
+For fixed $s$ this bounds the increasing $C_s(n)$. Along the sequences of Theorem~\ref{th:price} it diverges. Indeed, at each fixed $k$ its eventual lower bound is $C_s(k)\ge t_k\log k-22$. Now let $k$ grow. Dividing \eqref{normal} by $sC_s(n)$ gives the ratio needed even when $1-n^{-s}$ vanishes.
+
+For each odd prime,
+\[
+ t_p\log p \le (1-t_p)/s \le \log p,\qquad
+ 0\le\frac{c_pq_p}{s}\le\left(\frac{\log p}{p-2}\right)^2 .
+\]
+The middle expression in the second inequality tends to its right side. The latter is summable, since $(\log p)^2\le4\sqrt p$ and $p-2\ge p/3$. The logarithm estimate follows from $\log z\le\sqrt z$ for $z\ge1$, applied to $\sqrt p$. For any fixed initial segment take its limit first. The tails are bounded by the same convergent series. This proves Theorem~\ref{th:price}. The term at $3$ proves strict positivity.
+
+\smallskip
+\noindent\lean{\file{Damping}, \file{Abel}, \file{Mark}, \file{Exterior}, \file{Pricing}, \file{LocalLimit} and \file{Equivalent}. The finite bounds in \file{Dependence} give $s^2/45\le D_s(n)\le144s^2$ when $s\le1/88$ and $n^{-s}\le1/4$.}
+
+\newpage
+\section*{Frequency windows on a finite probability space}
+
+Let $K$ be any real statistic, $h>0$, $\alpha\in\RR$ and $Z$ a complex random variable with $|Z|\le1$, fixed during the integration. Write
+\[
+ E(Z,\alpha)=\frac1{2h}\int_{-h}^h
+       \left|\E\left[Z e^{\ii(\alpha+v)K}\right]\right|^2\dd v,\qquad
+ E_0=E(1,0),\qquad E_*=\sup_{Z,\alpha} E(Z,\alpha).
+\]
+For an independent copy $K'$ define $B=\Pp(h|K-K'|\le1)$ and $H=\Pp(\lfloor hK\rfloor=\lfloor hK'\rfloor)$.
+
+\begin{theorem}\label{th:energy}
+With no hypotheses on the distribution,
+\[
+ \frac38 B\le E_0\le E_*\le \min(4E_0,10H),\qquad H\le B.
+\]
+\end{theorem}
+Thus the single central test, even without any multiplier, detects failure of uniform decay. The inequality holds on every conditional row separately.
+
+\subsection*{Two rectangles}
+Index the sample points by $j$, with masses $w_j$, and put $A_j=hK_j$, $z_j=w_jZ_j e^{\ii\alpha K_j}$. Define
+\[
+ f(r)=\sum_j z_j e^{\ii rA_j},\qquad
+ J(R,S)=\int_{-R}^R\int_{-S}^{S}|f(r+t)|^2\dd t\dd r .
+\]
+The window is half the integral of $|f|^2$ over $[-1,1]$. Every inner interval of the square with $R=S=1/2$ lies in $[-1,1]$. Every inner interval for $R=1,S=2$ contains $[-1,1]$. The lengths in the outer variable give
+\[
+ J(1/2,1/2)\le2E(Z,\alpha),\qquad 4E(Z,\alpha)\le J(1,2).
+\]
+Using $\sinc x=\sin(x)/x$ with $\sinc 0=1$ and $d_{ij}=A_i-A_j$ gives
+\[
+ J(R,S)=4RS\sum_{i,j} z_i\overline{z_j}\,
+                   \sinc(Rd_{ij})\sinc(Sd_{ij}).
+\]
+On the small square for $E_0$ all terms are nonnegative. For $|d|\le1$ one has $\sinc(d/2)\ge\cos(d/2)\ge7/8$, so its square is at least $3/4$. This proves the lower estimate, including all diagonal terms.
+
+\smallskip
+\noindent\lean{\file{Wave}, \file{Transform} and \file{Geometry} prove the exact complex formula and the interval comparisons. The change of variable is in \file{Window}.}
+
+\newpage
+\section*{Summing a kernel without a logarithm}
+
+The outer rectangle gives
+\[
+ E(Z,\alpha)\le\sum_{i,j}w_iw_j\,g(d_{ij}),\qquad
+ g(x)=2|\sinc(2x)\sinc x|.
+\]
+The double-angle formula gives $|\sinc(2x)|\le|\sinc x|\le|\sinc(x/2)|$. It follows that the last sum is at most twice the small-square integral for the central test, hence at most $4E_0$.
+
+To compare with collisions, use $g(x)\le2$ everywhere and $g(x)\le1/x^2$ for $x\ne0$. Points in cells with indices $a,b\in\ZZ$ and $k=|a-b|\ge2$ have distance at least $k-1$. Thus between those cells we may use the majorant
+\[
+ G(k)=
+ \begin{cases}
+ 2&k=0,1,\\[2pt]
+ 2/(k(k-1))&k\ge2 .
+ \end{cases}
+\]
+For a fixed $a$ its row sum over all cells is $2+4+4\sum_{k\ge2}(1/(k-1)-1/k)=10$. Write $p_a=\Pp(\lfloor hK\rfloor=a)$. By $2p_ap_b\le p_a^2+p_b^2$ and symmetry,
+\[
+ E(Z,\alpha)\le\sum_{a,b}p_ap_bG(|a-b|)\le10\sum_a p_a^2=10H .
+\]
+Two points in the same cell are strictly less than one apart. This completes the proof of Theorem~\ref{th:energy}.
+
+\subsection*{Conditional normal approximation}
+Fix $m\in\RR$, $S>0$, and suppose the distribution function of $Y=(K-m)/S$ differs from the standard normal CDF $\G$ by at most $\epsilon$ in supremum norm. Each cell has length $1/(hS)$ on the $Y$ scale. Since the normal density is at most $2/5$, taking a left limit at the lower endpoint gives
+\[
+ p_a\le\frac{2}{5hS}+2\epsilon,\qquad
+ E_*\le\frac4{hS}+20\epsilon .
+\]
+This improves the inverse square-root window term of the paper. The coefficient of $\epsilon$ is larger. Taking the smaller of the two estimates preserves both advantages. The bound holds after averaging over arbitrary conditional rows even when the optimum changes in each row.
+
+\medskip
+\noindent\lean{\file{Comparison}, \file{Majorant}, \file{Bins}, \file{Collisions}, \file{Normal}, \file{Rate} and \file{Averages}. In the formal proof, every row sum is over a finite support.}
+
+\newpage
+\section*{The exact profile at a bounded scale}
+
+Write $F$ for the CDF of $Y$ and $T_G(R)=G(-R)+1-G(R)$ for a distribution function $G$. For $R\ge0$, clip $Y$ to $[-R,R]$ by replacing smaller values by $-R$ and larger ones by $R$. Its characteristic function becomes
+\[
+ e^{\ii tR}-\int_{-R}^R F(x)\,\ii t e^{\ii tx}\dd x .
+\]
+Indeed, integrate the derivative against the indicator of $Y\le x$ and take expectations. Endpoints do not affect the Lebesgue integral. Clipping changes the original characteristic function by at most $2T_F(R)$. The Gaussian cost is bounded in the same way, and $T_F(R)\le T_\G(R)+2\epsilon$. Therefore
+\[
+ \left|\E e^{\ii tY}-e^{-t^2/2}\right|
+ \le 4T_\G(R)+(4+2R|t|)\epsilon .
+\]
+For $-1\le r\le1$, centring $K$ leaves the modulus unchanged. Apply the bound at $t=hSr$ and use $\big||z|^2-|w|^2\big|\le2|z-w|$ on the unit disc. Finally,
+\[
+ \big|e^{-(hSr)^2}-e^{-(cr)^2}\big|\le |(hS)^2-c^2|.
+\]
+After integration this gives the finite estimate
+\begin{equation}\label{bounded}
+ \left|E_0-\int_0^1e^{-c^2r^2}\dd r\right|
+ \le 8T_\G(R)+(8+4RhS)\epsilon+|(hS)^2-c^2|.
+\end{equation}
+
+Now consider a sequence of finite experiments partitioned into rows. Their cardinalities and row probabilities may all change. Use the same $m,S,h$ within each experiment, but let $\epsilon$ vary with the row. Assume its row mean tends to zero. If $hS\to\infty$, the mean of $E_*$ tends to zero by the preceding page. If $hS\to c<\infty$, average \eqref{bounded} with the absolute value inside the mean. First fix $R$ and pass to the limit superior, then let $R\to\infty$. The limit profile is positive for every finite $c$ and equals one at zero.
+
+In the article the rows are indexed by the exact cofactor $D$, with $K=\Omega(n+2)$, $m=\log u$ and $S=\sqrt{\log u}$. This application requires the conditional normal approximation of Theorem~6.1. The interval estimates give no bound at the isolated parity frequency $\pi$.
+
+\medskip
+\noindent\lean{\file{Clip}, \file{Fubini}, \file{Test}, \file{Profile}, \file{Converse}, \file{Averages} and \file{Windows}. Mathlib supplies the characteristic function of the Gaussian.}
+
+\newpage
+\section*{What the exact observation can reveal}
+
+In the first-site experiment a designated prime $P$ of a squarefree $n\in(X,2X]$ is revealed first. A randomized rule may request further primes in uniform order. For two transcript laws $P_0,Q_0$ write $G$ for completion, recognized by the product exceeding $X$. Every proper subproduct is at most $n/2\le X$.
+
+The positive gap of two submeasures is $\Delta(p,q)=\sum_x(p(x)-q(x))_+$. Splitting the total variation of the probability laws gives
+\[
+ \V(P_0,Q_0)-P_0(G)=
+ \Delta(P_0|_{G^c},Q_0|_{G^c})-\sum_{x\in G}\min(P_0(x),Q_0(x)).
+\]
+Here restrictions are unnormalized. The two errors have opposite signs. The larger of their upper bounds controls the absolute error. To bound the first term, hide a uniformly chosen last unmarked factor $q$. A common simulation from $(n/q,P)$ runs the rule until it stops or requests the hidden factor, discarding that outcome in the second case. This produces precisely the incomplete submeasure. The positive gap contracts under the simulation. A residual nonnegative component under $Q_0$ costs nothing for this upper estimate.
+
+\subsection*{Conditioning}
+For probabilities $P,Q$ on the same finite space and an event $E$ with masses $a,b>0$,
+\[
+ \max(a,b)\,\V(P(\,\cdot\mid E),Q(\,\cdot\mid E))\le\V(P,Q).
+\]
+For example, when $a\ge b$ compare the positive parts of $a(p-q)$ and $ap-bq$, for the conditional probabilities $p,q$. Summing proves the assertion. Equality is possible when $a=b$ by adjoining a common outside atom. This halves the constant in the final conditioning argument of the marked-list section when only a lower bound on both masses is known.
+
+For mean row errors with differing priors the usual factor two is sharp. On a fair binary row use success probabilities $2a-a^2,a^2$. Compare with a common success probability $a$ and first-row probability $(1-a)/2$. The joint distance is $a/2$ while the mean conditional distance with the fair prior is $a(1-a)$. Their ratio tends to two.
+
+\medskip
+\noindent\lean{\file{Stopping}, \file{Deck}, \file{Policy}, \file{Threshold}, \file{Delete}, \file{Keys}, \file{Condition}, \file{Sharp} and \file{Rows}. These results give reductions for the arithmetic laws. The prime-distribution estimates required by those reductions remain open in this development.}
+
+\newpage
+\section*{Numerical size and scope of the results}
+
+The limit $A$ in Theorem~\ref{th:price} is about $2.02$. The first odd prime contributes $(\log 3)^2$ by itself. The additional finite calculation accompanying this note gives
+\[
+ 2.01970718<\sum_{2<p\le10^6}
+  \left(\frac{\log p}{p-2}\right)^2<2.01970719 .
+\]
+For $N=10^6$ bound the omitted primes by all integers. The function $(\log x)^2/x^2$ decreases above $e$, and $x/(x-2)$ also decreases. Hence the tail is at most
+\[
+ \left(\frac{N}{N-2}\right)^2\int_N^\infty
+    \frac{(\log x)^2}{x^2}\dd x
+ =\left(\frac{N}{N-2}\right)^2
+    \frac{(\log N)^2+2\log N+2}{N}<0.000221.
+\]
+The \href{\repo/blob/5a151e1052c9c83d6512f54139c646309fb31eef/scripts/diagnostics.py}{diagnostic program} uses 40 decimal digits, widens each correctly rounded logarithm by $10^{-36}$ in both directions and rounds the remaining positive operations outwards. See its \href{\repo/blob/5a151e1052c9c83d6512f54139c646309fb31eef/docs/diagnostics.json}{recorded output}. This numerical enclosure is separate from the formal series proof.
+
+\subsection*{Three distinct sources of error}
+\begin{itemize}
+\item Erasing the marked bit after choosing $R$ on a finite panel costs $D_s(n)$. Comparing the joint laws retains the mark throughout.
+\item Forcing a mark drawn from all odd primes into the displayed panel instead costs the exterior probability $1-C_s(n)/C_s(\infty)$. For $0<s\le1/44$ the estimate in \file{Cutoff} differs from $e^{-s\log y}$ by at most $89s$ at any real cutoff $y\ge1$, with $n=\lfloor y\rfloor$. This error concerns censoring, a different experiment.
+\item Relating these idealized experiments to integers weighted at two neighbouring sites requires arithmetic transfer. The results here alone cannot give the conditional prime process in the article.
+\end{itemize}
+
+\subsection*{Source and verification}
+B. Pouly, \href{https://doi.org/10.5281/zenodo.24578867}{\emph{Visible prime factors under neighbouring critical divisor weights}}, especially Sections 4--6. This note develops consequences and estimates for review. No priority claim is intended. The \href{\repo/tree/5a151e1052c9c83d6512f54139c646309fb31eef}{proof snapshot} uses Lean 4.37.0-rc2. The \href{\repo/blob/5a151e1052c9c83d6512f54139c646309fb31eef/docs/findings.md}{coverage report} identifies open parts by source statement.
+
+\smallskip
+\noindent{\small Text under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Code under \href{\repo/blob/5a151e1052c9c83d6512f54139c646309fb31eef/LICENSE}{Apache-2.0}.}
+\end{document}
