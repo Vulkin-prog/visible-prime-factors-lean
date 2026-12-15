@@ -1,0 +1,15 @@
+Visible prime factors under neighbouring critical divisor weights
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24578867
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+The software in this repository is distributed under Apache-2.0.
+
+VisiblePrimes/Factorial.lean adapts the factorial factorization argument
+and first prime power bound from ShiftedCofactor/Mertens.lean by
+Brice Pouly under Apache-2.0 at
+https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/313fec2dec1d49c636187b6e8ac2271d6eeb2bcc
+The new proof uses all primes through n, both valuation bounds and
+a telescoping correction to give a uniform absolute error.

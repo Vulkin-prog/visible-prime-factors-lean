@@ -1,0 +1,33 @@
+{
+  "zenodo": {
+    "archive_sha256": "e86c91db02636a17a84d5be0d02a214852c3a85078449e081b40255c2baeed3b",
+    "byte_match": true,
+    "output": [
+      "Poisson-cycle coefficients: all permutations of sizes 0 to 8.",
+      "Local marked law: 192 labelled configurations, exact normalisation and equality.",
+      "Marked-list projection: 6 cutoffs, exact conditional law and total variation loss.",
+      "Exact and censored marks: 64 visible prime sets, 729 nested projections, including the empty list.",
+      "Two unequal cofactor priors: exact exterior-label lift and conditional bounds at all six cutoffs.",
+      "Reconstruction threshold and incomplete-transcript kernel: 1004 marked origin/rule cases.",
+      "Binary and ternary Euler factors: every residue for p = 2, 3, 5, 7, 11, 13."
+    ]
+  },
+  "erasure": {
+    "pools": 1364,
+    "joint_states": 181896,
+    "arithmetic": "exact rational"
+  },
+  "price_constant": {
+    "cutoff": 1000000,
+    "odd_primes": 78497,
+    "partial_lower": "2.019707185460288941948094308861197793521",
+    "partial_upper": "2.019707185460288941948094308861197877921",
+    "all_integer_tail_upper": "0.0002205002350932092484850569906796194979344",
+    "full_upper": "2.019927685695382151196579365851877497419"
+  },
+  "windows": {
+    "direct_sinc_checks": 3072,
+    "tolerance": 1e-11,
+    "arithmetic": "binary64 diagnostics"
+  }
+}

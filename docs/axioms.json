@@ -1,0 +1,3458 @@
+{
+  "VisiblePrimes.ApproxNormal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.Law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.OnEvent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.Policy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.Results.adaptive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.adaptive_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.averaged_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.averaged_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.bounded_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.box_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.box_transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.box_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.central_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.collision_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.collision_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.compare_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.correction_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.damped_mertens": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.deletion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.disintegration_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.display_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.empirical_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.erasure_equivalent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.erasure_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.erasure_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.exact_labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.exact_simulation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.exterior_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.exterior_vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.first_mertens": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.fourier_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.last_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.mark_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.mark_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.mean_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.model_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.moving_marks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.normal_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.normal_increment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.orders_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.outside_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.pair_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.pool_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.price_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.price_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.profile_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.projected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.quadratic_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.reconstruct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.row_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.row_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.same_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.sharp_condition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.squarefree_stopping": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.stopping_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.stopping_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.tilt_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.tilt_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.total_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.total_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.visible_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.wave_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.widening": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.window_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.window_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Results.window_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.Transition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.Window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.adaptive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Stopping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.adaptive_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.average_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.average_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.averaged_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Averages.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.averaged_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Averages.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.averaged_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Averages.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.bounded_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Windows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.box_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Geometry.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.box_transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Transform.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.box_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Geometry.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.cellWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.cell_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Collisions.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cell_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rate.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cell_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Collisions.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.censor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.censor_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Condition.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.censor_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Condition.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.centered_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Converse.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.central": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.central_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.central_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Window.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cleared": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.cleared_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Erasure.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.clipped": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.clipped_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Test.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.closePairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.coin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.coin_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.coin_tv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.collision_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Collisions.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.collision_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Collisions.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.collision_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.column_transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Transform.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.compError": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.compare_kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.compare_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Window.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.compensated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Abel.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.completed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Stopping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.correction_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Correction.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.correction_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Correction.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cover_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Geometry.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cumulative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.cumulative_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.cumulative_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.damp_drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Damping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damp_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Damping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damp_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damp_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Damping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damp_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damp_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Damping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.damped_mertens": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Abel.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.deleted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.deletion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Threshold.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.delta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.delta_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.delta_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.delta_gaussian": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.disintegration_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.displayLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.display_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.distinguishing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.early": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.early_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.early_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.early_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.early_vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Threshold.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.empirical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.empirical_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Normal.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.empirical_clip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Test.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.empirical_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Test.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.empirical_kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Test.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.energy_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Geometry.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.envelope_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bins.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.envelope_cell_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bins.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.envelope_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bins.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.envelope_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bins.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.eraseRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.erase_pool": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Delete.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erase_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Delete.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasureCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.erasure_bracket": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Dependence.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasure_equivalent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Equivalent.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasure_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Dependence.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasure_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Dependence.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasure_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Erasure.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasure_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Pricing.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.erasure_term": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Pricing.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.event_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.exact_labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Projection.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.exact_simulation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Delete.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.exp_lip_right": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.exterior": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.exterior_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.exterior_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.exterior_vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.factorial_above": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Factorial.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.factorial_below": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Factorial.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.factorial_expand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Factorial.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.factors_div": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Keys.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.fee_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/LocalLimit.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fee_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fee_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/LocalLimit.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fee_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/LocalLimit.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.finish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.finish_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.first_mertens": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mertens.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fixed_le_worst": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rate.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.forced_bit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.forget_column": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fourier_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Test.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.fromKey": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.gap_contract": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.gap_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.gap_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Correction.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.gap_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.gaussian_clip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.gaussian_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.halfMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.hide": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.inclusion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.inclusion_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mark.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.incomplete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Stopping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.indicator_normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.inner_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Transform.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.inner_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Geometry.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.integral_wave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.joint_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.key_transition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Keys.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.large_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Transform.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.last_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Deck.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.last_orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Deck.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.last_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Deck.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.localFee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.logWeights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.log_square_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Pricing.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.log_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Damping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.lower_kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.lower_log_weights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mertens.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mainMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.markCount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.markLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.markSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.mark_bdd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mark.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_den": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mark.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mark.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mark_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mark.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.markedRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.marked_row_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.mass_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Damping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mean_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mem_orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Deck.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mix_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Delete.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.mixture_tv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Projection.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.model_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.modulated_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Window.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.moving_fee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.moving_marks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Equivalent.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.normal_cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Averages.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.normal_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Normal.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.normal_increment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Normal.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.normal_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.normal_piece": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.normalizer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.normalizing_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Equivalent.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.orderMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.order_prod": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Threshold.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.orders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.orders_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Deck.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.outer_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.outside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.outside_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.outside_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.pairCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.pair_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Window.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.panel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.panel_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.panel_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Third.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.panel_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Third.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.panel_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Third.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.part_finish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Threshold.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.part_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Condition.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.partialFee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.partial_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.partial_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.piece": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.piece_integrable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.piece_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.piece_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.pointwise_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Converse.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.pool": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.pool_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.pool_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Erasure.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.priceConstant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.price_bdd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.price_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.price_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Constant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.prime_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Threshold.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.prior_tv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.probability_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Projection.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.profile_full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.profile_lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.profile_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.projected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Projection.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.quadratic_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Bins.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.raw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.reach": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.reach_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.reach_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.reconstruct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Keys.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.reflect_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.restLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.row_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.row_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.row_erasure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Erasure.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.row_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.sameCell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.sameCell_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Collisions.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.same_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.scaled_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Condition.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.send": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.sharp_condition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Condition.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.side_condition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Condition.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.signal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.signal_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.signal_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.signal_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.signed_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.simulate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.simulate_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.sinc_double": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.sinc_smaller": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Comparison.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.sites_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Third.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.slope_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/LocalLimit.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.slope_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.slope_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.slope_primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Clip.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.small_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Transform.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.square_lip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Profile.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.squarefree_stopping": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Keys.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.standardize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.stopping_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Stopping.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.stopping_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Delete.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.suffix_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Threshold.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.table_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tails": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.third_mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Third.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tiltBit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.tilt_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Tilting.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tilt_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Tilting.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tilt_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Tilting.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tilt_separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Tilting.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tilted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.tilted_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Sharp.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.totalMark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.total_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.total_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Exterior.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.trial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.trial_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.trial_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Policy.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.tv_contract": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tv_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tv_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tv_swap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.tv_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mass.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.unforced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.upper_log_weights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Mertens.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.valuation_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Factorial.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.valuation_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Factorial.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.visible_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Projection.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.wave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.wave_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.wave_cont": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.wave_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.wave_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.wave_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Wave.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.wave_probability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Fubini.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.weight_big": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.weight_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.weight_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.weight_pos_of_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.weight_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Majorant.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.widening": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Windows.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.window_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Window.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.window_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Converse.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.window_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rate.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.worst": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/BasisData.lean",
+    "kind": "def"
+  },
+  "VisiblePrimes.worst_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rate.lean",
+    "kind": "theorem"
+  },
+  "VisiblePrimes.worst_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "VisiblePrimes/Rate.lean",
+    "kind": "theorem"
+  }
+}

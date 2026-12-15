@@ -1,0 +1,120 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc": {"stdout": "checked 51389 declarations\n", "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 51392 declarations (--verified)\n",
+      "stderr":
+      "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n"}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 51392 declarations (--verified)\n",
+      "stderr":
+      "con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-leche: stats: phases: parse 1.2s (index 0.0s), check 9.6s\ncon-leche: stats: check pool: 9.606s wall, 5 workers, 51392 records, busy 47.828s (99.5%); tail 0.033s after the last start, 5 busy then, 0.079s worker-time in it (48.0%)\ncon-leche: stats: peak RSS 0.50 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["VisiblePrimes.Results.stopping_identity",
+    "VisiblePrimes.Results.adaptive",
+    "VisiblePrimes.Results.orders_count",
+    "VisiblePrimes.Results.last_first",
+    "VisiblePrimes.Results.display_law",
+    "VisiblePrimes.Results.deletion",
+    "VisiblePrimes.Results.exact_simulation",
+    "VisiblePrimes.Results.stopping_upper",
+    "VisiblePrimes.Results.reconstruct",
+    "VisiblePrimes.Results.squarefree_stopping",
+    "VisiblePrimes.Results.sharp_condition",
+    "VisiblePrimes.Results.outside_exact",
+    "VisiblePrimes.Results.same_rows",
+    "VisiblePrimes.Results.mean_rows",
+    "VisiblePrimes.Results.adaptive_rows",
+    "VisiblePrimes.Results.row_maximum",
+    "VisiblePrimes.Results.disintegration_sharp",
+    "VisiblePrimes.Results.exact_labels",
+    "VisiblePrimes.Results.projected",
+    "VisiblePrimes.Results.visible_distance",
+    "VisiblePrimes.Results.wave_integral",
+    "VisiblePrimes.Results.box_transform",
+    "VisiblePrimes.Results.box_lower",
+    "VisiblePrimes.Results.box_upper",
+    "VisiblePrimes.Results.central_control",
+    "VisiblePrimes.Results.collision_lower",
+    "VisiblePrimes.Results.row_bound",
+    "VisiblePrimes.Results.quadratic_form",
+    "VisiblePrimes.Results.collision_control",
+    "VisiblePrimes.Results.window_energy",
+    "VisiblePrimes.Results.compare_windows",
+    "VisiblePrimes.Results.pair_criterion",
+    "VisiblePrimes.Results.normal_density",
+    "VisiblePrimes.Results.normal_increment",
+    "VisiblePrimes.Results.empirical_cell",
+    "VisiblePrimes.Results.window_rate",
+    "VisiblePrimes.Results.averaged_rate",
+    "VisiblePrimes.Results.widening",
+    "VisiblePrimes.Results.fourier_test",
+    "VisiblePrimes.Results.profile_positive",
+    "VisiblePrimes.Results.window_profile",
+    "VisiblePrimes.Results.averaged_profile",
+    "VisiblePrimes.Results.bounded_scale",
+    "VisiblePrimes.Results.correction_sum",
+    "VisiblePrimes.Results.first_mertens",
+    "VisiblePrimes.Results.damped_mertens",
+    "VisiblePrimes.Results.mark_uniform",
+    "VisiblePrimes.Results.mark_limit",
+    "VisiblePrimes.Results.total_positive",
+    "VisiblePrimes.Results.total_error",
+    "VisiblePrimes.Results.exterior_real",
+    "VisiblePrimes.Results.exterior_vanish",
+    "VisiblePrimes.Results.model_law",
+    "VisiblePrimes.Results.tilt_exact",
+    "VisiblePrimes.Results.tilt_model",
+    "VisiblePrimes.Results.pool_split",
+    "VisiblePrimes.Results.erasure_price",
+    "VisiblePrimes.Results.erasure_order",
+    "VisiblePrimes.Results.price_limit",
+    "VisiblePrimes.Results.price_positive",
+    "VisiblePrimes.Results.moving_marks",
+    "VisiblePrimes.Results.erasure_equivalent"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [6560/6656] Built VisiblePrimes.BasisData (1.2s)\n✔ [6562/6656] Built VisiblePrimes.Mass (1.5s)\n✔ [6564/6656] Built VisiblePrimes.Correction (1.8s)\n✔ [6566/6656] Built VisiblePrimes.Stopping (1.5s)\n✔ [6568/6656] Built VisiblePrimes.Condition (1.4s)\n✔ [6570/6656] Built VisiblePrimes.Factorial (1.8s)\n✔ [6572/6656] Built VisiblePrimes.Deck (1.4s)\n✔ [6574/6656] Built VisiblePrimes.Rows (1.6s)\n✔ [6576/6656] Built VisiblePrimes.Mertens (1.0s)\n✔ [6578/6656] Built VisiblePrimes.Policy (1.5s)\n✔ [6580/6656] Built VisiblePrimes.Wave (2.0s)\n✔ [6582/6656] Built VisiblePrimes.Sharp (2.8s)\n✔ [6584/6656] Built VisiblePrimes.Threshold (2.0s)\n✔ [6586/6656] Built VisiblePrimes.Damping (2.4s)\n✔ [6588/6656] Built VisiblePrimes.Transform (2.2s)\n✔ [6590/6656] Built VisiblePrimes.Projection (2.3s)\n✔ [6592/6656] Built VisiblePrimes.Delete (1.7s)\n✔ [6594/6656] Built VisiblePrimes.Abel (2.3s)\n✔ [6596/6656] Built VisiblePrimes.Geometry (2.1s)\n✔ [6598/6656] Built VisiblePrimes.Keys (1.3s)\n✔ [6600/6656] Built VisiblePrimes.Mark (2.2s)\n✔ [6602/6656] Built VisiblePrimes.Comparison (1.7s)\n✔ [6604/6656] Built VisiblePrimes.Exterior (1.7s)\n✔ [6606/6656] Built VisiblePrimes.Majorant (1.6s)\n✔ [6608/6656] Built VisiblePrimes.Bins (1.4s)\n✔ [6610/6656] Built VisiblePrimes.Collisions (1.1s)\n✔ [6612/6656] Built VisiblePrimes.Window (1.2s)\n✔ [6614/6656] Built VisiblePrimes.Normal (1.1s)\n✔ [6616/6656] Built VisiblePrimes.Rate (1.1s)\n✔ [6618/6656] Built VisiblePrimes.Clip (1.1s)\n✔ [6620/6656] Built VisiblePrimes.Fubini (1.6s)\n✔ [6622/6656] Built VisiblePrimes.Test (1.1s)\n✔ [6624/6656] Built VisiblePrimes.Profile (1.2s)\n✔ [6626/6656] Built VisiblePrimes.Converse (1.1s)\n✔ [6628/6656] Built VisiblePrimes.Averages (1.0s)\n✔ [6630/6656] Built VisiblePrimes.Windows (1.1s)\n✔ [6632/6656] Built VisiblePrimes.Cutoff (1.2s)\n✔ [6634/6656] Built VisiblePrimes.Bernoulli (1.2s)\n✔ [6636/6656] Built VisiblePrimes.Tilting (1.3s)\n✔ [6638/6656] Built VisiblePrimes.Erasure (1.3s)\n✔ [6640/6656] Built VisiblePrimes.Pricing (1.6s)\n✔ [6642/6656] Built VisiblePrimes.Third (1.6s)\n✔ [6644/6656] Built VisiblePrimes.Dependence (1.2s)\n✔ [6646/6656] Built VisiblePrimes.LocalLimit (1.1s)\n✔ [6648/6656] Built VisiblePrimes.Constant (1.1s)\n✔ [6650/6656] Built VisiblePrimes.Equivalent (1.0s)\n✔ [6652/6656] Built VisiblePrimes (746ms)\n✔ [6654/6656] Built Solution (1.6s)\nBuild completed successfully (6656 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [6559/6561] Built Challenge (2.1s)\nwarning: Challenge.lean:324:8: declaration uses `sorry`\nwarning: Challenge.lean:329:8: declaration uses `sorry`\nwarning: Challenge.lean:337:8: declaration uses `sorry`\nwarning: Challenge.lean:340:8: declaration uses `sorry`\nwarning: Challenge.lean:345:8: declaration uses `sorry`\nwarning: Challenge.lean:351:8: declaration uses `sorry`\nwarning: Challenge.lean:359:8: declaration uses `sorry`\nwarning: Challenge.lean:369:8: declaration uses `sorry`\nwarning: Challenge.lean:382:8: declaration uses `sorry`\nwarning: Challenge.lean:387:8: declaration uses `sorry`\nwarning: Challenge.lean:400:8: declaration uses `sorry`\nwarning: Challenge.lean:405:8: declaration uses `sorry`\nwarning: Challenge.lean:409:8: declaration uses `sorry`\nwarning: Challenge.lean:413:8: declaration uses `sorry`\nwarning: Challenge.lean:418:8: declaration uses `sorry`\nwarning: Challenge.lean:425:8: declaration uses `sorry`\nwarning: Challenge.lean:432:8: declaration uses `sorry`\nwarning: Challenge.lean:438:8: declaration uses `sorry`\nwarning: Challenge.lean:442:8: declaration uses `sorry`\nwarning: Challenge.lean:448:8: declaration uses `sorry`\nwarning: Challenge.lean:456:8: declaration uses `sorry`\nwarning: Challenge.lean:460:8: declaration uses `sorry`\nwarning: Challenge.lean:465:8: declaration uses `sorry`\nwarning: Challenge.lean:468:8: declaration uses `sorry`\nwarning: Challenge.lean:472:8: declaration uses `sorry`\nwarning: Challenge.lean:476:8: declaration uses `sorry`\nwarning: Challenge.lean:480:8: declaration uses `sorry`\nwarning: Challenge.lean:484:8: declaration uses `sorry`\nwarning: Challenge.lean:488:8: declaration uses `sorry`\nwarning: Challenge.lean:492:8: declaration uses `sorry`\nwarning: Challenge.lean:496:8: declaration uses `sorry`\nwarning: Challenge.lean:501:8: declaration uses `sorry`\nwarning: Challenge.lean:508:8: declaration uses `sorry`\nwarning: Challenge.lean:511:8: declaration uses `sorry`\nwarning: Challenge.lean:514:8: declaration uses `sorry`\nwarning: Challenge.lean:519:8: declaration uses `sorry`\nwarning: Challenge.lean:524:8: declaration uses `sorry`\nwarning: Challenge.lean:530:8: declaration uses `sorry`\nwarning: Challenge.lean:538:8: declaration uses `sorry`\nwarning: Challenge.lean:543:8: declaration uses `sorry`\nwarning: Challenge.lean:546:8: declaration uses `sorry`\nwarning: Challenge.lean:552:8: declaration uses `sorry`\nwarning: Challenge.lean:559:8: declaration uses `sorry`\nwarning: Challenge.lean:568:8: declaration uses `sorry`\nwarning: Challenge.lean:571:8: declaration uses `sorry`\nwarning: Challenge.lean:574:8: declaration uses `sorry`\nwarning: Challenge.lean:578:8: declaration uses `sorry`\nwarning: Challenge.lean:582:8: declaration uses `sorry`\nwarning: Challenge.lean:586:8: declaration uses `sorry`\nwarning: Challenge.lean:589:8: declaration uses `sorry`\nwarning: Challenge.lean:592:8: declaration uses `sorry`\nwarning: Challenge.lean:596:8: declaration uses `sorry`\nwarning: Challenge.lean:601:8: declaration uses `sorry`\nwarning: Challenge.lean:604:8: declaration uses `sorry`\nwarning: Challenge.lean:608:8: declaration uses `sorry`\nwarning: Challenge.lean:612:8: declaration uses `sorry`\nwarning: Challenge.lean:617:8: declaration uses `sorry`\nwarning: Challenge.lean:623:8: declaration uses `sorry`\nwarning: Challenge.lean:627:8: declaration uses `sorry`\nwarning: Challenge.lean:630:8: declaration uses `sorry`\nwarning: Challenge.lean:633:8: declaration uses `sorry`\nwarning: Challenge.lean:639:8: declaration uses `sorry`\nBuild completed successfully (6561 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}
